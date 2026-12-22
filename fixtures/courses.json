@@ -1,0 +1,67 @@
+[
+  {
+    "_id": "demo0",
+    "nameRU": "Йога",
+    "nameEN": "Yoga",
+    "description": "Учебный пример",
+    "directions": ["Баланс"],
+    "fitting": ["Вы хотите тренироваться дома"],
+    "workouts": ["first", "second"],
+    "durationInDays": 2,
+    "dailyDurationInMinutes": { "from": 10, "to": 20 },
+    "difficulty": "начальный",
+    "order": 0
+  },
+  {
+    "_id": "demo1",
+    "nameRU": "Стретчинг",
+    "nameEN": "Stretching",
+    "description": "Учебный пример",
+    "directions": ["Баланс"],
+    "fitting": ["Вы хотите тренироваться дома"],
+    "workouts": ["first", "second"],
+    "durationInDays": 2,
+    "dailyDurationInMinutes": { "from": 10, "to": 20 },
+    "difficulty": "начальный",
+    "order": 1
+  },
+  {
+    "_id": "demo2",
+    "nameRU": "Фитнес",
+    "nameEN": "Fitness",
+    "description": "Учебный пример",
+    "directions": ["Баланс"],
+    "fitting": ["Вы хотите тренироваться дома"],
+    "workouts": ["first", "second"],
+    "durationInDays": 2,
+    "dailyDurationInMinutes": { "from": 10, "to": 20 },
+    "difficulty": "начальный",
+    "order": 2
+  },
+  {
+    "_id": "demo3",
+    "nameRU": "Степ-аэробика",
+    "nameEN": "StepAirobic",
+    "description": "Учебный пример",
+    "directions": ["Баланс"],
+    "fitting": ["Вы хотите тренироваться дома"],
+    "workouts": ["first", "second"],
+    "durationInDays": 2,
+    "dailyDurationInMinutes": { "from": 10, "to": 20 },
+    "difficulty": "начальный",
+    "order": 3
+  },
+  {
+    "_id": "demo4",
+    "nameRU": "Бодифлекс",
+    "nameEN": "BodyFlex",
+    "description": "Учебный пример",
+    "directions": ["Баланс"],
+    "fitting": ["Вы хотите тренироваться дома"],
+    "workouts": ["first", "second"],
+    "durationInDays": 2,
+    "dailyDurationInMinutes": { "from": 10, "to": 20 },
+    "difficulty": "начальный",
+    "order": 4
+  }
+]

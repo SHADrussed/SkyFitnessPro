@@ -1,0 +1,13 @@
+{
+  "_id": "demo0",
+  "nameRU": "Йога",
+  "nameEN": "Yoga",
+  "description": "Учебный пример",
+  "directions": ["Баланс"],
+  "fitting": ["Вы хотите тренироваться дома"],
+  "workouts": ["first", "second"],
+  "durationInDays": 2,
+  "dailyDurationInMinutes": { "from": 10, "to": 20 },
+  "difficulty": "начальный",
+  "order": 0
+}
