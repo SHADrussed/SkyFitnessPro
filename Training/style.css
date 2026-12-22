@@ -1,0 +1,10 @@
+iframe {
+  width: 100%;
+  aspect-ratio: 16/9;
+  border: 0;
+  border-radius: 22px;
+  background: #161c25;
+}
+.box .grid {
+  margin-bottom: 30px;
+}
